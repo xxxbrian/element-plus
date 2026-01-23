@@ -90,7 +90,7 @@
     "async-validator": "^4.2.5",
     "dayjs": "^1.11.13",
     "escape-html": "^1.0.3",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "lodash-es": "^4.17.21",
     "lodash-unified": "^1.0.2",
     "memoize-one": "^6.0.0",
